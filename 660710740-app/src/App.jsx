@@ -1,12 +1,15 @@
-import logo from './logo.svg';
+// import logo from './logo.svg';
 import './App.css';
-import Hello from './hello';
-import Goodbye from './Goodbye';
+// import Hello from './hello';
+// import Goodbye from './Goodbye';
 import JSXExamples from './components/JSXExamples';
+import TodoList from './components/TodoList';
+import UserCard from './components/UserCard';
+
 function App() {
   return (
     <div className="App">
-      <Hello/>
+      {/* <Hello/>
       <header className="App-header">
         <img src={logo} className="App-logo" alt="logo" />
         <p>
@@ -21,8 +24,11 @@ function App() {
           Learn React
         </a>
       </header>
-       <Goodbye/>
+       <Goodbye/> */}
      <JSXExamples/>
+     <UserCard/>
+     <TodoList/>
+    
     </div>
   );
 }
